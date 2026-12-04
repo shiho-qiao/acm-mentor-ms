@@ -1,0 +1,62 @@
+acm-mentor/SKILL.md
+  h_80aaa1dfd67833 1-63
+acm-mentor/assets/AGENT.template.md
+  h_80aaa1dfd67833 1-32
+acm-mentor/assets/algorithm-note.template.md
+  h_80aaa1dfd67833 1-64
+acm-mentor/assets/code-templates.template.md
+  h_80aaa1dfd67833 1-125
+acm-mentor/assets/daily-practice.template.md
+  h_80aaa1dfd67833 1-18
+acm-mentor/assets/error-notebook.template.md
+  h_80aaa1dfd67833 1-27
+acm-mentor/assets/prerequisite-graph.template.md
+  h_80aaa1dfd67833 1-31
+acm-mentor/assets/problem-note.template.md
+  h_80aaa1dfd67833 1-64
+acm-mentor/assets/progress-tracker.template.md
+  h_80aaa1dfd67833 1-28
+acm-mentor/assets/review-queue.template.md
+  h_80aaa1dfd67833 1-21
+acm-mentor/assets/study-guide.template.md
+  h_80aaa1dfd67833 1-102
+acm-mentor/assets/test-records.template.md
+  h_80aaa1dfd67833 1-25
+acm-mentor/assets/training-plan.template.md
+  h_80aaa1dfd67833 1-31
+acm-mentor/assets/weakness-analysis.template.md
+  h_80aaa1dfd67833 1-25
+acm-mentor/references/ext-code-review.md
+  h_80aaa1dfd67833 1-26
+acm-mentor/references/ext-complexity-check.md
+  h_80aaa1dfd67833 1-30
+acm-mentor/references/ext-multi-language-templates.md
+  h_80aaa1dfd67833 1-28
+acm-mentor/references/maintenance.md
+  h_80aaa1dfd67833 1-36
+acm-mentor/references/p0-init.md
+  h_80aaa1dfd67833 1-49
+acm-mentor/references/p1-consult.md
+  h_80aaa1dfd67833 1-55
+acm-mentor/references/p2-learn.md
+  h_80aaa1dfd67833 1-69
+acm-mentor/references/p3-practice.md
+  h_80aaa1dfd67833 1-44
+acm-mentor/references/p4-review.md
+  h_80aaa1dfd67833 1-41
+acm-mentor/references/p5-assess.md
+  h_80aaa1dfd67833 1-54
+acm-mentor/references/workspace-layout.md
+  h_80aaa1dfd67833 1-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.12",
+  "base_commit_sha": "bd404caebad39251283d551b2c929809f4cccd76",
+  "prompts": {},
+  "humans": {
+    "h_80aaa1dfd67833": {
+      "author": "gWX1522935 <grqiaoweilong2@h-partners.com>"
+    }
+  }
+}
